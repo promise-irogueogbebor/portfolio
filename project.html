@@ -3,76 +3,108 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Project — Promise Irogue Ogbebor</title>
+  <title>Thuisnetwerk — Promise Irogue Ogbebor</title>
   <meta name="description" content="Ontdek een project van Promise Irogue Ogbebor: wat ik maakte, hoe ik het aanpakte en wat ik ervan leerde.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="css/tailwind.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <div class="mx-auto max-w-5xl px-4">
+  <a class="naar-inhoud" href="#inhoud">Naar de inhoud</a>
 
-    <header class="flex flex-wrap items-center justify-between gap-4 border-b rand py-4">
-      <a href="index.html" class="text-xl font-bold">Promise Irogue Ogbebor</a>
+  <div class="mx-auto flex max-w-6xl flex-col gap-10 px-4 py-6">
+
+    <header class="balk-onder flex flex-wrap items-center justify-between gap-4">
+      <a class="logo" href="index.html"><span class="text-xl font-bold">Promise Irogue Ogbebor</span><span class="gedempt text-sm">Systemen en Netwerkbeheer</span></a>
 
       <input type="checkbox" id="menu-knop" class="peer sr-only md:hidden">
-      <label for="menu-knop" class="flex cursor-pointer items-center gap-2 border rand px-3 py-2 md:hidden">
+      <label for="menu-knop" class="menu-knop flex cursor-pointer items-center gap-2 px-3 py-2 md:hidden">
         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
         Menu
       </label>
 
-      <nav id="menu" aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
-        <ul class="flex flex-col gap-1 md:flex-row md:gap-2">
-        <li><a href="index.html" class="block px-3 py-2 menu-link">Home</a></li>
-        <li><a href="portfolio.html" class="block px-3 py-2 menu-link">Portfolio</a></li>
-        <li><a href="project.html" class="block px-3 py-2 menu-link" aria-current="page">Project</a></li>
-        <li><a href="contact.html" class="block px-3 py-2 menu-link">Contact</a></li>
+      <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+        <ul class="menu flex flex-col gap-3 md:flex-row md:gap-6">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </header>
 
-    <div class="grid gap-8 py-8 md:grid-cols-3">
-      <main class="flex flex-col gap-6 md:col-span-2">
-        <div>
-          <p class="label gedempt">Project</p>
-          <h1 class="text-4xl font-bold">Thuisnetwerk</h1>
-        </div>
-        <figure>
-          <img src="images/project-netwerk.jpg" alt="Schets van mijn thuisnetwerk met router, switch en computers" width="800" height="600" class="aspect-[4/3] w-full object-cover">
-          <figcaption class="mt-2 text-sm gedempt">Schets van mijn thuisnetwerk.</figcaption>
+    <div class="grid grid-cols-1 gap-8 lg:grid-cols-3">
+
+      <main id="inhoud" class="flex flex-col gap-6 lg:col-span-2">
+        <nav aria-label="Kruimelpad">
+          <p class="gedempt"><a href="portfolio.html">Portfolio</a> › Thuisnetwerk</p>
+        </nav>
+        <h1 class="text-3xl font-bold md:text-4xl">Thuisnetwerk</h1>
+        <ul class="flex flex-wrap gap-2">
+          <li class="label">netwerken</li>
+          <li class="label">Packet Tracer</li>
+        </ul>
+        <figure class="flex flex-col gap-2">
+          <img src="images/project-netwerk.jpg" alt="Schets van mijn thuisnetwerk met router, switch en computers" width="800" height="600">
+          <figcaption class="gedempt text-sm">Schets van mijn thuisnetwerk.</figcaption>
         </figure>
-        <section>
-          <h2 class="text-2xl font-bold">Over dit project</h2>
-          <p class="mt-2">Voor dit project heb ik thuis een klein netwerk opgezet. Ik heb gekeken hoe de toestellen met elkaar praten en hoe je IP-adressen verdeelt.</p>
+
+        <section class="flex flex-col gap-2">
+          <h2 class="text-2xl font-semibold">Over dit project</h2>
+          <p>Voor dit project heb ik thuis een klein netwerk opgezet. Ik heb gekeken hoe de toestellen met elkaar praten en hoe je IP-adressen verdeelt.</p>
         </section>
-        <section>
-          <h2 class="text-2xl font-bold">Wat ik deed</h2>
-          <ul class="mt-2 flex flex-col gap-2">
+
+        <section class="flex flex-col gap-2">
+          <h2 class="text-2xl font-semibold">Wat ik deed</h2>
+          <ul class="vinkjes flex flex-col gap-2">
             <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> De router ingesteld</li>
             <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Een switch aangesloten</li>
             <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> IP-adressen gepland</li>
             <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> De verbinding getest met ping</li>
           </ul>
         </section>
+
+        <p class="flex flex-wrap justify-between gap-4">
+          <a class="knop knop-rand" href="portfolio.html">← Alle projecten</a>
+          <a class="knop knop-vol" href="contact.html">Neem contact op →</a>
+        </p>
       </main>
 
-      <aside class="blok p-4">
-        <h2 class="text-xl font-bold">Info</h2>
-        <dl class="mt-2">
-          <dt class="font-bold">Datum</dt>
-          <dd>Oktober 2026</dd>
-          <dt class="mt-2 font-bold">Gebruikt</dt>
-          <dd>Router, switch, Windows, Packet Tracer</dd>
-        </dl>
-        <p class="mt-4"><a href="portfolio.html" class="underline">Terug naar portfolio</a></p>
+      <aside class="blok flex flex-col gap-6 lg:self-start">
+        <section class="flex flex-col gap-3">
+          <h2 class="text-xl font-semibold">Projectinfo</h2>
+          <dl class="grid grid-cols-3 gap-2">
+            <dt class="font-semibold">Datum</dt>
+            <dd class="gedempt col-span-2">Oktober 2026</dd>
+            <dt class="font-semibold">Gebruikt</dt>
+            <dd class="gedempt col-span-2">Router, switch, Windows, Packet Tracer</dd>
+          </dl>
+        </section>
+        <section class="flex flex-col gap-3">
+          <h2 class="text-xl font-semibold">Andere projecten</h2>
+          <ul class="flex flex-col gap-4">
+            <li class="grid grid-cols-3 items-center gap-4">
+              <img src="images/project-server.jpg" alt="Linux server in de terminal" width="800" height="600" loading="lazy">
+              <a class="col-span-2" href="portfolio.html#project-2">Linux server</a>
+            </li>
+            <li class="grid grid-cols-3 items-center gap-4">
+              <img src="images/project-pi.jpg" alt="Raspberry Pi als kleine webserver" width="800" height="600" loading="lazy">
+              <a class="col-span-2" href="portfolio.html#project-3">Raspberry Pi</a>
+            </li>
+          </ul>
+        </section>
       </aside>
     </div>
 
-    <footer class="flex flex-col gap-2 border-t rand py-4 text-sm sm:flex-row sm:items-center sm:justify-between">
-      <p>&copy; 2026 Promise Irogue Ogbebor — Systemen en Netwerkbeheer</p>
-      <a href="#" class="flex items-center">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
-        <span class="sr-only">Naar boven</span>
-      </a>
+    <footer class="balk-boven flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+      <p class="gedempt">&copy; 2026 Promise Irogue Ogbebor · Systemen en Netwerkbeheer</p>
+      <ul class="flex flex-wrap gap-x-6 gap-y-2">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="mailto:promise.irobebor@gmail.com">E-mail</a></li>
+      </ul>
     </footer>
 
   </div>
