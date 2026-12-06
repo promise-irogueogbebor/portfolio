@@ -8,9 +8,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/css/glightbox.min.css">
   <link rel="stylesheet" href="css/tailwind.css">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" href="images/logo-icoon.png">
+  <script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/js/glightbox.min.js" defer></script>
   <script src="js/script.js" defer></script>
 </head>
 <body>
@@ -45,7 +47,7 @@
           <li class="label">netwerken</li>
           <li class="label">Packet Tracer</li>
         </ul>
-        <img class="beeld" src="images/sfeerbeeld-netwerk.jpg" alt="Sfeerbeeld van een netwerk in turquoise" width="1920" height="1080">
+        <a class="foto" href="images/sfeerbeeld-netwerk.jpg" data-gallery="project" data-description="Sfeerbeeld van een netwerk in turquoise"><img class="beeld" src="images/sfeerbeeld-netwerk.jpg" alt="Sfeerbeeld van een netwerk in turquoise" width="1920" height="1080"></a>
 
         <section class="flex flex-col gap-2">
           <h2 class="text-2xl font-semibold">Over dit project</h2>
@@ -92,8 +94,8 @@
         </section>
 
         <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
-          <img class="beeld" src="images/sfeerbeeld-terminal.jpg" alt="Terminalscherm met een ping-test" width="1920" height="1080" loading="lazy">
-          <img class="beeld" src="images/sfeerbeeld-serverruimte.jpg" alt="Serverruimte met racks" width="1920" height="1080" loading="lazy">
+          <a class="foto" href="images/sfeerbeeld-terminal.jpg" data-gallery="project" data-description="Terminalscherm met een ping-test"><img class="beeld" src="images/sfeerbeeld-terminal.jpg" alt="Terminalscherm met een ping-test" width="1920" height="1080" loading="lazy"></a>
+          <a class="foto" href="images/sfeerbeeld-serverruimte.jpg" data-gallery="project" data-description="Serverruimte met racks"><img class="beeld" src="images/sfeerbeeld-serverruimte.jpg" alt="Serverruimte met racks" width="1920" height="1080" loading="lazy"></a>
         </div>
 
         <nav class="volg-nav grid grid-cols-1 gap-4 sm:grid-cols-2" aria-label="Andere projecten bekijken">

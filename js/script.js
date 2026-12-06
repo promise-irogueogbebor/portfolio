@@ -49,3 +49,10 @@ if (zoekVeld && projecten.length > 0) {
 
   toonProjecten();
 }
+
+if (typeof GLightbox === "function" && document.querySelector(".foto")) {
+  GLightbox({
+    selector: ".foto",
+    loop: true
+  });
+}
