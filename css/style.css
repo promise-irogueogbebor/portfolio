@@ -484,3 +484,29 @@ textarea:focus-visible,
     .lg\:self-start { align-self: flex-start; }
   }
 }
+
+.foto {
+  display: block;
+  cursor: zoom-in;
+}
+
+.foto img {
+  transition: opacity 0.2s;
+}
+
+.foto:hover img {
+  opacity: 0.85;
+}
+
+.glightbox-clean .gslide-description {
+  background-color: var(--vlak);
+}
+
+.glightbox-clean .gdesc-inner {
+  padding: 0.75rem 1rem;
+}
+
+.glightbox-clean .gslide-desc {
+  color: var(--tekst);
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+}
