@@ -10,14 +10,14 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="css/tailwind.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo-icoon.png">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
-  <a class="naar-inhoud" href="#inhoud">Naar de inhoud</a>
-
   <div class="mx-auto flex max-w-6xl flex-col gap-10 px-4 py-6">
 
     <header class="balk-onder flex flex-wrap items-center justify-between gap-4">
-      <a class="logo" href="index.html"><span class="text-xl font-bold">Promise Irogue Ogbebor</span><span class="gedempt text-sm">Systemen en Netwerkbeheer</span></a>
+      <a href="index.html"><img class="logo" src="images/logo.png" alt="Promise Irogue Ogbebor – Systemen en Netwerkbeheer" width="282" height="59"></a>
 
       <input type="checkbox" id="menu-knop" class="peer sr-only md:hidden">
       <label for="menu-knop" class="menu-knop flex cursor-pointer items-center gap-2 px-3 py-2 md:hidden">
@@ -38,7 +38,7 @@
 
       <main id="inhoud" class="projecten flex flex-col gap-6 lg:col-span-2">
         <h1 class="text-3xl font-bold md:text-4xl">Portfolio</h1>
-        <p class="max-w-2xl">Hier staan de projecten die ik tijdens mijn opleiding gemaakt heb. Kies een onderwerp om de projecten te filteren.</p>
+        <p class="max-w-2xl">Hier staan de projecten die ik tijdens mijn opleiding gemaakt heb. Kies een onderwerp of zoek op een woord. Klik op een project voor meer uitleg.</p>
 
         <fieldset class="flex flex-wrap gap-2">
           <legend class="verborgen">Filter de projecten</legend>
@@ -52,33 +52,63 @@
           <label class="filter-knop" for="filter-web">Web</label>
         </fieldset>
 
+        <div class="zoek-veld flex flex-col gap-2">
+          <label for="zoek" class="font-semibold">Zoek een project</label>
+          <input type="search" id="zoek" placeholder="Bijvoorbeeld: Linux, Packet Tracer of API" autocomplete="off" aria-describedby="zoek-aantal">
+          <p class="gedempt text-sm" id="zoek-aantal" aria-live="polite">6 projecten</p>
+        </div>
+
         <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
-          <article class="blok kaart kaart-klikbaar project cat-netwerken flex flex-col gap-3" id="project-1">
-            <img src="images/project-netwerk.jpg" alt="Schets van mijn thuisnetwerk" width="800" height="600">
-            <h3 class="text-lg font-semibold"><a class="kaart-link" href="project.html">Thuisnetwerk</a></h3>
+          <article class="blok kaart kaart-klikbaar project cat-netwerken flex flex-col gap-3" id="project-1" data-zoek="thuisnetwerk een router, een switch en een paar toestellen verbonden. netwerken packet tracer router, switch, windows, packet tracer">
+            <img src="images/sfeerbeeld-netwerk.jpg" alt="Sfeerbeeld van een netwerk in turquoise" width="1920" height="1080">
+            <p class="gedempt text-sm">Oktober 2026</p>
+            <h2 class="text-lg font-semibold"><a class="kaart-link" href="project-thuisnetwerk.html">Thuisnetwerk</a></h2>
             <p class="gedempt">Een router, een switch en een paar toestellen verbonden.</p>
             <ul class="flex flex-wrap gap-2"><li class="label">netwerken</li><li class="label">Packet Tracer</li></ul>
-            <p class="accent font-semibold">Lees meer →</p>
+            <p class="meer">Bekijk project →</p>
           </article>
-          <article class="blok kaart project cat-servers flex flex-col gap-3" id="project-2">
-            <img src="images/project-server.jpg" alt="Linux server in de terminal" width="800" height="600">
-            <h3 class="text-lg font-semibold">Linux server</h3>
+          <article class="blok kaart kaart-klikbaar project cat-servers flex flex-col gap-3" id="project-2" data-zoek="linux server ubuntu server geïnstalleerd in een virtuele machine. servers linux ubuntu server, virtualbox, ssh, nginx">
+            <img src="images/sfeerbeeld-terminal.jpg" alt="Terminalscherm van een server" width="1920" height="1080">
+            <p class="gedempt text-sm">Oktober 2026</p>
+            <h2 class="text-lg font-semibold"><a class="kaart-link" href="project-linux-server.html">Linux server</a></h2>
             <p class="gedempt">Ubuntu Server geïnstalleerd in een virtuele machine.</p>
             <ul class="flex flex-wrap gap-2"><li class="label">servers</li><li class="label">Linux</li></ul>
+            <p class="meer">Bekijk project →</p>
           </article>
-          <article class="blok kaart project cat-servers flex flex-col gap-3" id="project-3">
-            <img src="images/project-pi.jpg" alt="Raspberry Pi als kleine webserver" width="800" height="600" loading="lazy">
-            <h3 class="text-lg font-semibold">Raspberry Pi</h3>
-            <p class="gedempt">Een kleine webserver thuis op een Raspberry Pi.</p>
-            <ul class="flex flex-wrap gap-2"><li class="label">servers</li><li class="label">Raspberry Pi</li></ul>
+          <article class="blok kaart kaart-klikbaar project cat-web flex flex-col gap-3" id="project-3" data-zoek="api&#x27;s testen met postman requests naar publieke api&#x27;s sturen en de json-antwoorden lezen. web postman api postman, pokéapi, json">
+            <img src="images/project-postman.jpg" alt="Een GET-request naar een API met het JSON-antwoord" width="1920" height="1080" loading="lazy">
+            <p class="gedempt text-sm">November 2026</p>
+            <h2 class="text-lg font-semibold"><a class="kaart-link" href="project-postman.html">API&#x27;s testen met Postman</a></h2>
+            <p class="gedempt">Requests naar publieke API&#x27;s sturen en de JSON-antwoorden lezen.</p>
+            <ul class="flex flex-wrap gap-2"><li class="label">web</li><li class="label">Postman</li><li class="label">API</li></ul>
+            <p class="meer">Bekijk project →</p>
           </article>
-          <article class="blok kaart project cat-web flex flex-col gap-3" id="project-4">
-            <img src="images/project-website.jpg" alt="Code van deze portfolio website" width="800" height="600" loading="lazy">
-            <h3 class="text-lg font-semibold">Portfolio website</h3>
+          <article class="blok kaart kaart-klikbaar project cat-web flex flex-col gap-3" id="project-4" data-zoek="portfolio website deze website, gemaakt met html en tailwind. web html tailwind html, css, tailwind, github, netlify">
+            <img src="images/project-website.jpg" alt="HTML-code naast een voorbeeld van de portfolio website" width="1920" height="1080" loading="lazy">
+            <p class="gedempt text-sm">November – december 2026</p>
+            <h2 class="text-lg font-semibold"><a class="kaart-link" href="project-portfolio-website.html">Portfolio website</a></h2>
             <p class="gedempt">Deze website, gemaakt met HTML en Tailwind.</p>
             <ul class="flex flex-wrap gap-2"><li class="label">web</li><li class="label">HTML</li><li class="label">Tailwind</li></ul>
+            <p class="meer">Bekijk project →</p>
+          </article>
+          <article class="blok kaart kaart-klikbaar project cat-netwerken flex flex-col gap-3" id="project-5" data-zoek="bekabelingsplan webwiz een gestructureerde bekabeling voor een kantoor, uitgewerkt in packet tracer. netwerken packet tracer bekabeling packet tracer, patchpanelen, switches, cat6 u/utp">
+            <img src="images/project-webwiz.jpg" alt="Schema van een rack met patchpanelen en switches" width="1920" height="1080" loading="lazy">
+            <p class="gedempt text-sm">November 2026</p>
+            <h2 class="text-lg font-semibold"><a class="kaart-link" href="project-webwiz.html">Bekabelingsplan Webwiz</a></h2>
+            <p class="gedempt">Een gestructureerde bekabeling voor een kantoor, uitgewerkt in Packet Tracer.</p>
+            <ul class="flex flex-wrap gap-2"><li class="label">netwerken</li><li class="label">Packet Tracer</li><li class="label">bekabeling</li></ul>
+            <p class="meer">Bekijk project →</p>
+          </article>
+          <article class="blok kaart kaart-klikbaar project cat-servers flex flex-col gap-3" id="project-6" data-zoek="powershell-scripts kleine scripts die taken in windows automatiseren. servers powershell scripting powershell, windows">
+            <img src="images/project-powershell.jpg" alt="PowerShell-venster met een paar commando&#x27;s" width="1920" height="1080" loading="lazy">
+            <p class="gedempt text-sm">November 2026</p>
+            <h2 class="text-lg font-semibold"><a class="kaart-link" href="project-powershell.html">PowerShell-scripts</a></h2>
+            <p class="gedempt">Kleine scripts die taken in Windows automatiseren.</p>
+            <ul class="flex flex-wrap gap-2"><li class="label">servers</li><li class="label">PowerShell</li><li class="label">scripting</li></ul>
+            <p class="meer">Bekijk project →</p>
           </article>
         </div>
+        <p class="geen-resultaat blok" id="geen-resultaat" hidden>Geen projecten gevonden. Probeer een ander woord of kies "Alle".</p>
       </main>
 
       <aside class="blok flex flex-col gap-4 lg:self-start">
@@ -95,7 +125,8 @@
           <li class="label">Windows</li>
           <li class="label">Linux</li>
           <li class="label">Packet Tracer</li>
-          <li class="label">Raspberry Pi</li>
+          <li class="label">Postman</li>
+          <li class="label">PowerShell</li>
           <li class="label">HTML</li>
           <li class="label">Tailwind</li>
         </ul>
@@ -104,13 +135,15 @@
     </div>
 
     <footer class="balk-boven flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-      <p class="gedempt">&copy; 2026 Promise Irogue Ogbebor · Systemen en Netwerkbeheer</p>
-      <ul class="flex flex-wrap gap-x-6 gap-y-2">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="mailto:promise.irobebor@gmail.com">E-mail</a></li>
-      </ul>
+      <p class="gedempt">&copy; <span class="jaar">2026</span> Promise Irogue Ogbebor · Systemen en Netwerkbeheer</p>
+      <nav aria-label="Voettekst">
+        <ul class="flex flex-wrap gap-x-6 gap-y-2">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mailto:promise.irobebor@gmail.com">E-mail</a></li>
+        </ul>
+      </nav>
     </footer>
 
   </div>

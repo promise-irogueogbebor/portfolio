@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API&#x27;s testen met Postman — Promise Irogue Ogbebor</title>
+  <meta name="description" content="API&#x27;s testen met Postman: een project van Promise Irogue Ogbebor. Requests naar publieke API&#x27;s sturen en de JSON-antwoorden lezen.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo-icoon.png">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="mx-auto flex max-w-6xl flex-col gap-10 px-4 py-6">
+
+    <header class="balk-onder flex flex-wrap items-center justify-between gap-4">
+      <a href="index.html"><img class="logo" src="images/logo.png" alt="Promise Irogue Ogbebor – Systemen en Netwerkbeheer" width="282" height="59"></a>
+
+      <input type="checkbox" id="menu-knop" class="peer sr-only md:hidden">
+      <label for="menu-knop" class="menu-knop flex cursor-pointer items-center gap-2 px-3 py-2 md:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        Menu
+      </label>
+
+      <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+        <ul class="menu flex flex-col gap-3 md:flex-row md:gap-6">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="grid grid-cols-1 gap-8 lg:grid-cols-3">
+
+      <main id="inhoud" class="flex flex-col gap-6 lg:col-span-2">
+        <nav aria-label="Kruimelpad">
+          <p class="gedempt"><a href="portfolio.html">Portfolio</a> › API&#x27;s testen met Postman</p>
+        </nav>
+        <h1 class="text-3xl font-bold md:text-4xl">API&#x27;s testen met Postman</h1>
+        <p class="intro">Requests naar publieke API&#x27;s sturen en de JSON-antwoorden lezen.</p>
+        <ul class="flex flex-wrap gap-2">
+          <li class="label">web</li>
+          <li class="label">Postman</li>
+          <li class="label">API</li>
+        </ul>
+        <img class="beeld" src="images/project-postman.jpg" alt="Een GET-request naar een API met het JSON-antwoord" width="1920" height="1080">
+
+        <section class="flex flex-col gap-2">
+          <h2 class="text-2xl font-semibold">Over dit project</h2>
+          <p>Een API is een manier waarop programma&#x27;s gegevens met elkaar delen. Met Postman kan je zelf een vraag (request) naar een API sturen en het antwoord bekijken.</p>
+          <p>Ik heb gewerkt met de gratis PokéAPI en een paar andere publieke API&#x27;s.</p>
+        </section>
+
+        <section class="blok doel flex flex-col gap-2">
+          <h2 class="accent text-lg font-semibold">Doel</h2>
+          <p>Leren hoe een request en een response werken en hoe je een JSON-antwoord leest.</p>
+        </section>
+
+        <section class="flex flex-col gap-2">
+          <h2 class="text-2xl font-semibold">Wat ik deed</h2>
+          <ul class="vinkjes flex flex-col gap-2">
+            <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> GET-requests gestuurd naar de PokéAPI</li>
+            <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> De statuscodes bekeken (200, 404)</li>
+            <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Het JSON-antwoord gelezen en de juiste gegevens gezocht</li>
+            <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Parameters aan de URL toegevoegd</li>
+            <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Requests bewaard in een collectie</li>
+          </ul>
+        </section>
+
+        <section class="flex flex-col gap-2">
+          <h2 class="text-2xl font-semibold">Statuscodes die ik tegenkwam</h2>
+          <div class="tabel-wrap">
+            <table class="tabel">
+              <thead>
+                <tr><th scope="col">Code</th><th scope="col">Betekenis</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>200 OK</td><td>Het request is gelukt</td></tr>
+                <tr><td>404 Not Found</td><td>De pagina of het item bestaat niet</td></tr>
+                <tr><td>500 Server Error</td><td>Er ging iets mis op de server</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="flex flex-col gap-2">
+          <h2 class="text-2xl font-semibold">Voorbeeld van een request</h2>
+          <pre class="code"><code>GET https://pokeapi.co/api/v2/pokemon/pikachu
+
+200 OK  ·  148 ms
+{
+  &quot;name&quot;: &quot;pikachu&quot;,
+  &quot;id&quot;: 25
+}</code></pre>
+        </section>
+
+        <section class="flex flex-col gap-2">
+          <h2 class="text-2xl font-semibold">Wat ik leerde</h2>
+          <p>Ik kan nu een API testen zonder code te schrijven. Ik weet ook wat een statuscode zegt als iets niet werkt.</p>
+        </section>
+
+        <nav class="volg-nav grid grid-cols-1 gap-4 sm:grid-cols-2" aria-label="Andere projecten bekijken">
+          <a class="blok volg-link flex flex-col gap-1" href="project-linux-server.html"><span class="gedempt text-sm">← Vorig project</span> Linux server</a>
+          <a class="blok volg-link volg-rechts flex flex-col gap-1" href="project-portfolio-website.html"><span class="gedempt text-sm">Volgend project →</span> Portfolio website</a>
+        </nav>
+
+        <p class="flex flex-wrap justify-between gap-4">
+          <a class="knop knop-rand" href="portfolio.html">← Alle projecten</a>
+          <a class="knop knop-vol" href="contact.html">Neem contact op →</a>
+        </p>
+      </main>
+
+      <aside class="blok flex flex-col gap-6 lg:self-start">
+        <section class="flex flex-col gap-3">
+          <h2 class="text-xl font-semibold">Projectinfo</h2>
+          <dl class="grid grid-cols-3 gap-2">
+            <dt class="font-semibold">Datum</dt>
+            <dd class="gedempt col-span-2">November 2026</dd>
+            <dt class="font-semibold">Soort</dt>
+            <dd class="gedempt col-span-2">Individueel</dd>
+            <dt class="font-semibold">Gebruikt</dt>
+            <dd class="gedempt col-span-2">Postman, PokéAPI, JSON</dd>
+          </dl>
+        </section>
+        <section class="flex flex-col gap-3">
+          <h2 class="text-xl font-semibold">Andere projecten</h2>
+          <ul class="flex flex-col gap-4">
+            <li class="grid grid-cols-3 items-center gap-4">
+              <img src="images/project-website.jpg" alt="HTML-code naast een voorbeeld van de portfolio website" width="1920" height="1080" loading="lazy">
+              <a class="col-span-2" href="project-portfolio-website.html">Portfolio website</a>
+            </li>
+            <li class="grid grid-cols-3 items-center gap-4">
+              <img src="images/project-webwiz.jpg" alt="Schema van een rack met patchpanelen en switches" width="1920" height="1080" loading="lazy">
+              <a class="col-span-2" href="project-webwiz.html">Bekabelingsplan Webwiz</a>
+            </li>
+            <li class="grid grid-cols-3 items-center gap-4">
+              <img src="images/project-powershell.jpg" alt="PowerShell-venster met een paar commando&#x27;s" width="1920" height="1080" loading="lazy">
+              <a class="col-span-2" href="project-powershell.html">PowerShell-scripts</a>
+            </li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+
+    <footer class="balk-boven flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+      <p class="gedempt">&copy; <span class="jaar">2026</span> Promise Irogue Ogbebor · Systemen en Netwerkbeheer</p>
+      <nav aria-label="Voettekst">
+        <ul class="flex flex-wrap gap-x-6 gap-y-2">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mailto:promise.irobebor@gmail.com">E-mail</a></li>
+        </ul>
+      </nav>
+    </footer>
+
+  </div>
+</body>
+</html>

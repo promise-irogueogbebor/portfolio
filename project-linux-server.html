@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linux server — Promise Irogue Ogbebor</title>
+  <meta name="description" content="Linux server: een project van Promise Irogue Ogbebor. Ubuntu Server geïnstalleerd in een virtuele machine.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo-icoon.png">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="mx-auto flex max-w-6xl flex-col gap-10 px-4 py-6">
+
+    <header class="balk-onder flex flex-wrap items-center justify-between gap-4">
+      <a href="index.html"><img class="logo" src="images/logo.png" alt="Promise Irogue Ogbebor – Systemen en Netwerkbeheer" width="282" height="59"></a>
+
+      <input type="checkbox" id="menu-knop" class="peer sr-only md:hidden">
+      <label for="menu-knop" class="menu-knop flex cursor-pointer items-center gap-2 px-3 py-2 md:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        Menu
+      </label>
+
+      <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+        <ul class="menu flex flex-col gap-3 md:flex-row md:gap-6">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="grid grid-cols-1 gap-8 lg:grid-cols-3">
+
+      <main id="inhoud" class="flex flex-col gap-6 lg:col-span-2">
+        <nav aria-label="Kruimelpad">
+          <p class="gedempt"><a href="portfolio.html">Portfolio</a> › Linux server</p>
+        </nav>
+        <h1 class="text-3xl font-bold md:text-4xl">Linux server</h1>
+        <p class="intro">Ubuntu Server geïnstalleerd in een virtuele machine.</p>
+        <ul class="flex flex-wrap gap-2">
+          <li class="label">servers</li>
+          <li class="label">Linux</li>
+        </ul>
+        <img class="beeld" src="images/sfeerbeeld-terminal.jpg" alt="Terminalscherm van een server" width="1920" height="1080">
+
+        <section class="flex flex-col gap-2">
+          <h2 class="text-2xl font-semibold">Over dit project</h2>
+          <p>In dit project heb ik Ubuntu Server geïnstalleerd in een virtuele machine. Een server heeft geen grafisch scherm, dus alles gebeurt met commando&#x27;s in de terminal.</p>
+          <p>Daarna heb ik de server beveiligd en er een kleine webserver op gezet.</p>
+        </section>
+
+        <section class="blok doel flex flex-col gap-2">
+          <h2 class="accent text-lg font-semibold">Doel</h2>
+          <p>Een werkende Linux server maken die ik van op mijn eigen laptop kan beheren met SSH.</p>
+        </section>
+
+        <section class="flex flex-col gap-2">
+          <h2 class="text-2xl font-semibold">Wat ik deed</h2>
+          <ul class="vinkjes flex flex-col gap-2">
+            <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Een virtuele machine gemaakt in VirtualBox</li>
+            <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Ubuntu Server geïnstalleerd</li>
+            <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Updates gedaan met apt</li>
+            <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Een gebruiker met sudo-rechten aangemaakt</li>
+            <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> SSH ingesteld om van op afstand te werken</li>
+            <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> De webserver nginx geïnstalleerd en getest</li>
+          </ul>
+        </section>
+
+        <section class="flex flex-col gap-2">
+          <h2 class="text-2xl font-semibold">Commando&#x27;s die ik gebruikte</h2>
+          <pre class="code"><code>sudo apt update &amp;&amp; sudo apt upgrade
+sudo adduser promise
+sudo usermod -aG sudo promise
+sudo apt install openssh-server nginx
+systemctl status nginx</code></pre>
+        </section>
+
+        <section class="flex flex-col gap-2">
+          <h2 class="text-2xl font-semibold">Wat ik leerde</h2>
+          <p>Ik werk nu veel vlotter in de terminal. Ik begrijp ook beter hoe rechten werken en waarom je niet altijd als root moet werken.</p>
+        </section>
+
+        <div class="grid grid-cols-1 gap-4">
+          <img class="beeld" src="images/sfeerbeeld-serverruimte.jpg" alt="Serverruimte met racks vol servers" width="1920" height="1080" loading="lazy">
+        </div>
+
+        <nav class="volg-nav grid grid-cols-1 gap-4 sm:grid-cols-2" aria-label="Andere projecten bekijken">
+          <a class="blok volg-link flex flex-col gap-1" href="project-thuisnetwerk.html"><span class="gedempt text-sm">← Vorig project</span> Thuisnetwerk</a>
+          <a class="blok volg-link volg-rechts flex flex-col gap-1" href="project-postman.html"><span class="gedempt text-sm">Volgend project →</span> API&#x27;s testen met Postman</a>
+        </nav>
+
+        <p class="flex flex-wrap justify-between gap-4">
+          <a class="knop knop-rand" href="portfolio.html">← Alle projecten</a>
+          <a class="knop knop-vol" href="contact.html">Neem contact op →</a>
+        </p>
+      </main>
+
+      <aside class="blok flex flex-col gap-6 lg:self-start">
+        <section class="flex flex-col gap-3">
+          <h2 class="text-xl font-semibold">Projectinfo</h2>
+          <dl class="grid grid-cols-3 gap-2">
+            <dt class="font-semibold">Datum</dt>
+            <dd class="gedempt col-span-2">Oktober 2026</dd>
+            <dt class="font-semibold">Soort</dt>
+            <dd class="gedempt col-span-2">Individueel</dd>
+            <dt class="font-semibold">Gebruikt</dt>
+            <dd class="gedempt col-span-2">Ubuntu Server, VirtualBox, SSH, nginx</dd>
+          </dl>
+        </section>
+        <section class="flex flex-col gap-3">
+          <h2 class="text-xl font-semibold">Andere projecten</h2>
+          <ul class="flex flex-col gap-4">
+            <li class="grid grid-cols-3 items-center gap-4">
+              <img src="images/project-postman.jpg" alt="Een GET-request naar een API met het JSON-antwoord" width="1920" height="1080" loading="lazy">
+              <a class="col-span-2" href="project-postman.html">API&#x27;s testen met Postman</a>
+            </li>
+            <li class="grid grid-cols-3 items-center gap-4">
+              <img src="images/project-website.jpg" alt="HTML-code naast een voorbeeld van de portfolio website" width="1920" height="1080" loading="lazy">
+              <a class="col-span-2" href="project-portfolio-website.html">Portfolio website</a>
+            </li>
+            <li class="grid grid-cols-3 items-center gap-4">
+              <img src="images/project-webwiz.jpg" alt="Schema van een rack met patchpanelen en switches" width="1920" height="1080" loading="lazy">
+              <a class="col-span-2" href="project-webwiz.html">Bekabelingsplan Webwiz</a>
+            </li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+
+    <footer class="balk-boven flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+      <p class="gedempt">&copy; <span class="jaar">2026</span> Promise Irogue Ogbebor · Systemen en Netwerkbeheer</p>
+      <nav aria-label="Voettekst">
+        <ul class="flex flex-wrap gap-x-6 gap-y-2">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mailto:promise.irobebor@gmail.com">E-mail</a></li>
+        </ul>
+      </nav>
+    </footer>
+
+  </div>
+</body>
+</html>
