@@ -60,22 +60,26 @@ if (typeof GLightbox === "function" && document.querySelector(".foto")) {
 const kaartVak = document.getElementById("kaart");
 
 if (kaartVak && typeof L === "object") {
-  const plek = { naam: "Antwerpen, België", ligging: [51.2194, 4.4025], zoom: 13 };
+  const plek = { naam: "AP Hogeschool, campus Noorderplaats", ligging: [51.2303, 4.4145], zoom: 14 };
 
   const kaart = L.map(kaartVak, { scrollWheelZoom: false }).setView(plek.ligging, plek.zoom);
 
-  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bijdragers'
   }).addTo(kaart);
 
-  L.circleMarker(plek.ligging, {
-    radius: 9,
-    color: "#2ec4b6",
-    weight: 3,
-    fillColor: "#2ec4b6",
-    fillOpacity: 0.35
-  }).addTo(kaart).bindPopup(plek.naam).openPopup();
+  const pin = L.divIcon({
+    className: "",
+    html: '<div class="kaart-pin"><img src="images/logo-icoon.png" alt=""></div>',
+    iconSize: [56, 56],
+    iconAnchor: [28, 28],
+    popupAnchor: [0, -30]
+  });
+
+  L.marker(plek.ligging, { icon: pin, alt: "AP Hogeschool, campus Noorderplaats" })
+    .addTo(kaart)
+    .bindPopup(plek.naam + "<br>Noorderplaats 2, 2000 Antwerpen");
 
   kaart.on("click", function () {
     kaart.scrollWheelZoom.enable();
