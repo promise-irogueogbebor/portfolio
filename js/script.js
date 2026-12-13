@@ -56,3 +56,31 @@ if (typeof GLightbox === "function" && document.querySelector(".foto")) {
     loop: true
   });
 }
+
+const kaartVak = document.getElementById("kaart");
+
+if (kaartVak && typeof L === "object") {
+  const plek = { naam: "Antwerpen, België", ligging: [51.2194, 4.4025], zoom: 13 };
+
+  const kaart = L.map(kaartVak, { scrollWheelZoom: false }).setView(plek.ligging, plek.zoom);
+
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+  }).addTo(kaart);
+
+  L.circleMarker(plek.ligging, {
+    radius: 9,
+    color: "#2ec4b6",
+    weight: 3,
+    fillColor: "#2ec4b6",
+    fillOpacity: 0.35
+  }).addTo(kaart).bindPopup(plek.naam).openPopup();
+
+  kaart.on("click", function () {
+    kaart.scrollWheelZoom.enable();
+  });
+  kaart.on("mouseout", function () {
+    kaart.scrollWheelZoom.disable();
+  });
+}

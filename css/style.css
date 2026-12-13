@@ -498,6 +498,20 @@ textarea:focus-visible,
   opacity: 0.85;
 }
 
+.landkaart {
+  display: block;
+  width: 100%;
+  height: 260px;
+  border: 1px solid var(--rand);
+  border-radius: var(--hoek);
+  background-color: var(--vlak-licht);
+  z-index: 0;
+}
+
+.landkaart .leaflet-tile-pane {
+  filter: invert(0.9) hue-rotate(180deg) saturate(0.8);
+}
+
 .glightbox-clean .gslide-description {
   background-color: var(--vlak);
 }
